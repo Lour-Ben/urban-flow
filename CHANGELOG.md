@@ -24,3 +24,11 @@ Agregado
 Sprint_1 - Día 7 — Conclusión
 Agregado
 - Redacción de conclusión sobre el dataset en README.md
+
+## [Sprint_1] - Día 2 — Descarga y análisis del dataset raw
+### Agregado
+- Descarga del dataset speeding_fines.csv
+- Almacenamiento en data/raw
+- Visualización de las 5 primeras filas
+- Análisis de tipos de datos
+- Conteo de valores nulos
