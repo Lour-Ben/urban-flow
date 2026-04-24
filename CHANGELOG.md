@@ -7,3 +7,19 @@ Sprint_1 - Día 4 — Clase FineAnalyzer
 - Método exceso promedio de velocidad
 - Método exceso real promedio de velocidad
 - Método conteo de multas por ubicación
+
+Sprint_1 - Día 5 — Gráficos
+Agregado
+- Gráfico de barras top 10 patentes más reincidentes
+- Gráfico de torta porcentaje de infracciones por hora
+- Gráfico de barras horizontal infracciones por mes
+- Gráfico de líneas exceso de velocidad por hora
+- Gráfico de líneas exceso de velocidad por fecha
+
+Sprint_1 - Día 5 — Gráficos
+Agregado
+- Gráfico de barras top 10 patentes más reincidentes
+- Gráfico de torta porcentaje de infracciones por hora
+- Gráfico de barras horizontal infracciones por mes
+- Gráfico de líneas exceso de velocidad por hora
+- Gráfico de líneas exceso de velocidad por fecha
