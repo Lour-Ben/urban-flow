@@ -66,3 +66,16 @@ Agregado
 - Creación de columna exceso_velocidad
 - Eliminación de filas sin infracción real
 - Guardado del dataset limpio en data/interim/speeding_fines.csv
+
+## [Sprint_1] - Día 3 — Normalización y limpieza de datos
+### Agregado
+- Normalización de fechas al formato YYYY-MM-DD
+- Normalización de horas al formato 24hs
+- Normalización de ubicaciones
+- Normalización de patentes
+- Eliminación de filas con valores relevantes vacíos
+- Detección y eliminación de outliers
+- Creación de columna exceso_velocidad_real
+- Creación de columna exceso_velocidad
+- Eliminación de filas sin infracción real
+- Guardado del dataset limpio en data/interim/speeding_fines.csv
