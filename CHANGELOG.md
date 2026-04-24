@@ -23,3 +23,13 @@ Agregado
 - Gráfico de barras horizontal infracciones por mes
 - Gráfico de líneas exceso de velocidad por hora
 - Gráfico de líneas exceso de velocidad por fecha
+
+Sprint_1 - Día 6 — Porcentaje de infracciones inválidas
+Agregado
+- Cálculo del porcentaje de infracciones con fecha inválida 1932-01-01
+- Cálculo del porcentaje de infracciones con hora inválida 00:00
+
+Sprint_1 - Día 6 — Porcentaje de infracciones inválidas
+Agregado
+- Cálculo del porcentaje de infracciones con fecha inválida 1932-01-01
+- Cálculo del porcentaje de infracciones con hora inválida 00:00
